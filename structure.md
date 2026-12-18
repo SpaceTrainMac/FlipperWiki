@@ -4,7 +4,7 @@
 
 **You are in FlipperWiki** - the wiki for whoever is at the glass: one page per thing a player can point at, compiled by an LLM out of rule files cut one at a time from the documents next door. The only repository here with prose of its own, and nothing under wiki/ is written by a person.
 
-The Space Train (MAC, 1987) project is 15 repositories. This table is generated into all of them, so that each one knows the others.
+The Space Train (MAC, 1987) project is 16 repositories. This table is generated into all of them, so that each one knows the others.
 
 | Repository | What it holds | This repository | Remote |
 |---|---|---|---|
@@ -18,6 +18,7 @@ The Space Train (MAC, 1987) project is 15 repositories. This table is generated 
 | [FlipperMaster](../FlipperMaster) | the master's thesis about the wizard, written for the Faculty of Informatics at TU Wien: the proposal, the nine chapters, the bibliography and the vendored document class. Prose about the machine and the programs beside it, and none of them in it - the figures are copied in, so it builds from this checkout alone | no direct link | [SpaceTrainMac/FlipperMaster](https://github.com/SpaceTrainMac/FlipperMaster) |
 | [FlipperSounds](../FlipperSounds) | the five sound sets the engine plays, each with its own sounds.json and icon | no direct link | [SpaceTrainMac/FlipperSounds](https://github.com/SpaceTrainMac/FlipperSounds) |
 | [FlipperDeploy](../FlipperDeploy) | how a release reaches the cabinet: the installer, the slot scripts and the updater that put a built, signed engine and the sound sets onto the Pi, keep two versions and a fallback, and go back by themselves. One design record so far, and nothing built | no direct link | [SpaceTrainMac/FlipperDeploy](https://github.com/SpaceTrainMac/FlipperDeploy) |
+| [FlipperFake](../FlipperFake) | the FakeFlipper: an STM32 board that stands in for the switch matrix and plays back a timed file of switch closures it receives over USART - the input format, a sender that checks a file before it goes out, and sequences to send. Its firmware is not here | no direct link | [SpaceTrainMac/FlipperFake](https://github.com/SpaceTrainMac/FlipperFake) |
 | [FlipperMisc](../FlipperMisc) | the junkyard: material rather than product, that nothing in this project builds, reads or needs - two captured UART traces mcp can replay by hand, an Xcode project that will not open from a clone, a test bench that has not compiled since 2024-12-26, and somebody's scratch file | no direct link | [SpaceTrainMac/FlipperMisc](https://github.com/SpaceTrainMac/FlipperMisc) |
 | [FlipperSTM](../FlipperSTM) | the STM32 firmware. Empty. Whether the firmware is one repository or two - this one, or FlipperSTM_In and FlipperSTM_Out - is undecided as of 2026-08-29 | no direct link | [SpaceTrainMac/FlipperSTM](https://github.com/SpaceTrainMac/FlipperSTM) |
 | [FlipperSTM_In](../FlipperSTM_In) | the firmware for STM32-IN, which owns the switch matrix and is the only source of inbound frames. Empty, and see FlipperSTM | no direct link | [SpaceTrainMac/FlipperSTM_In](https://github.com/SpaceTrainMac/FlipperSTM_In) |
