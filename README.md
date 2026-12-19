@@ -6,7 +6,8 @@
         what do I do now?
 ```
 
-**This repository has prose of its own, and it is the only one in the project that does.** It is a
+**This repository's prose is its own**: nothing here is taken over from another repository when
+it is built. It is a
 wiki for whoever is at the glass of the Space Train (MAC, 1987) — the cabinet, the
 [Visual Pinball table](../FlipperVPX) or the [browser simulator](../FlipperSimulator) — one page per
 thing a player can point at, written and kept by an LLM. Nothing under `wiki/` is written by a
@@ -48,10 +49,8 @@ one that needed more than one page is filed under `wiki/questions/`.
 ## Which way the arrows point
 
 **This repository reads nothing and is read by nothing.** Every rule names the document it was cut
-from, which is a citation and not a dependency: the wiki answers from its own pages. It is the
-second root in [structure.md](../FlipperArchitecture/structure.md)'s map — **once it has a row
-there**, which waits on the remote under the organisation. Until then it is a local checkout, and
-the root's link checks do not read it.
+from, which is a citation and not a dependency: the wiki answers from its own pages. It is one of
+the roots in [structure.md](../FlipperArchitecture/structure.md)'s map.
 
 ## What is here
 

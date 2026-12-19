@@ -53,8 +53,8 @@ supersedes:                   # a rule number, when this one replaces an earlier
 - **Never edited.** When the machine changes, a new rule is appended with `supersedes:` naming the
   old one. Lint keys on that field.
 - **Numbered in the order added**, four digits. The number is an identity, not a ranking.
-- **The first line is the source as a link**, so that the root's `check_anchors.py` verifies the
-  section exists. `source:` is the same fact for the LLM.
+- **The first line is the source as a link**, so that the root's `check_anchors.py --all` lists it
+  if the section moves (`raw/` is frozen and is not gated). `source:` is the same fact for the LLM.
 - A person may write a rule: `source: RooL, at the cabinet, 2026-09-14` is legal provenance.
 
 ## A page
