@@ -10,6 +10,10 @@ a document into rule files and stops; each rule's ingest is a separate, later st
 takeaways, so that a person can look at the cut before the wiki is built from it. The shape of a
 rule file is [CLAUDE.md](../../../CLAUDE.md#a-rule-file) and is not restated here.
 
+**Work in a worktree set, never in the checkout**: `./worktrees.py add <branch> FlipperWiki` in
+FlipperArchitecture, then work in `.worktrees/<branch>/FlipperWiki/`
+([agents.md](../../../../FlipperArchitecture/conventions/agents.md)).
+
 ## The grain
 
 - **One bold-led paragraph is one rule.** Every paragraph in the project's documents opens with a
@@ -62,7 +66,7 @@ rule file is [CLAUDE.md](../../../CLAUDE.md#a-rule-file) and is not restated her
 **A section describing one of the machine's own files is cut on what shows at the glass, and the
 file's contents are not cut at all.** [CLAUDE.md](../../../CLAUDE.md#what-is-never-here) settles
 it: what `settings.json` *means* is a rule, and what is in it is not. So cabinet.md §1's generated
-table of twenty keys, its worked example and its two-files-in-the-tree paragraph are skipped, while
+table of keys, its worked example and its two-files-in-the-tree paragraph are skipped, while
 *hold the left flipper while the radio is playing and the volume climbs* is cut — the first is a
 file and the second is a gesture. **Say in the commit what was left out and by which test**, and
 count the lines, so that the next reader can tell a decision from an oversight. §2, by contrast, is
@@ -70,9 +74,9 @@ cut whole: a service menu is nothing but things a person does and things the gla
 
 ## Doing it
 
-1. Read the section in the checkout beside this one, on whatever branch it is on, and note the
+1. Read the section at `../<checkout>` from your worktree set, and note the
    commit: `git -C ../<checkout> rev-parse --short HEAD`. That is `as-of`.
-2. Find the last rule number: `ls raw/rules/ | sort | tail -1`. Continue from it.
+2. Find the last rule number: `ls raw/rules/[0-9]*.md | sort | tail -1`. Continue from it.
 3. For each rule, in document order: the file `raw/rules/NNNN-<slug>.md`, the front matter, the
    source as a link on the first line — the section's anchor, as the root's `check_anchors.py`
    slugs it — then the paragraph **verbatim**. The slug is the bold sentence, lower-cased, at most

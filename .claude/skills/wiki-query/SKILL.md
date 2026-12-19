@@ -9,6 +9,9 @@ description: Answer a question about the Space Train machine from FlipperWiki's 
 from the raw layer every time; an answer built from the documents next door improves nothing and
 bypasses every citation the pages carry.
 
+**A filed answer is a commit, so it is made in a worktree set** (`./worktrees.py add <branch>
+FlipperWiki` in FlipperArchitecture); an answer that is only given needs none.
+
 ## Doing it
 
 1. `wiki/index.md` first — it is the catalogue, one line per page. Pick the pages whose title,

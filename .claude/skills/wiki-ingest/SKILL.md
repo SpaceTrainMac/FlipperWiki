@@ -8,6 +8,10 @@ description: Process one rule from FlipperWiki/raw/rules/ into the wiki - read i
 **One rule, five outputs, one commit.** This is the gist's ingest applied to one raw file, and the
 shape of every file it writes is [CLAUDE.md](../../../CLAUDE.md#a-page). Read that first.
 
+**Work in a worktree set, never in the checkout**: `./worktrees.py add <branch> FlipperWiki` in
+FlipperArchitecture, then work in `.worktrees/<branch>/FlipperWiki/`
+([agents.md](../../../../FlipperArchitecture/conventions/agents.md)).
+
 ## The five outputs, in order
 
 1. **Read.** The rule file, `wiki/index.md`, and every existing page whose `aliases` or title
@@ -58,7 +62,8 @@ door; the takeaways say so.
 - Do not append a second paragraph about a thing a page already has a paragraph about.
 - Do not add front-matter fields. Four, and `aliases` is the only list.
 - Do not ingest two rules in one commit.
-- **Do not link to a page a later rule will create.** The link check refuses it, and rightly: a
+- **Do not link to a page a later rule will create.** No check refuses it —
+  `check_links.py --dead` only lists it — so this rule is the one that holds: a
   wiki that points forward is a wiki with dead links in it between two commits. Name the thing in
   words and let the rule that creates the page come back and point at it — and say so in both
   commits, so the second one knows what it owes the first.
